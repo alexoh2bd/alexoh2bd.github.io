@@ -22,7 +22,7 @@
         <a class="row-title" href="{{ .href }}" rel="noopener noreferrer">{{ .title }}</a>
         <p class="row-sub">{{ .blurb }}</p>
       </div>
-      <span class="row-date">Paper</span>
+      <span class="row-date">{{ .venue }}</span>
     </article>
     {{ end }}
     {{ range where $posts "Params.tags" "intersect" (slice "evals") }}{{ partial "post-row.html" . }}{{ end }}
@@ -32,6 +32,12 @@
 <section class="section" aria-labelledby="writing-head">
   <h2 class="section-head" id="writing-head">Recent writing</h2>
   <div class="rows">
+    {{ range .Site.Data.publications }}
+    <article class="row">
+      <a class="row-title" href="{{ .href }}" rel="noopener noreferrer">{{ .title }}</a>
+      <span class="row-date">{{ .venue }}</span>
+    </article>
+    {{ end }}
     {{ range first 5 $posts }}
     <article class="row">
       <a class="row-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
@@ -42,19 +48,6 @@
   <a class="more" href="{{ "/blog/" | relURL }}">All writing →</a>
 </section>
 
-<section class="section" aria-labelledby="papers-head">
-  <h2 class="section-head" id="papers-head">Papers</h2>
-  <div class="rows">
-    {{ range .Site.Data.publications }}
-    <article class="row row--stack">
-      <a class="row-title" href="{{ .href }}" rel="noopener noreferrer">{{ .title }}</a>
-      <p class="row-sub">{{ .authors }}</p>
-      <p class="row-meta">{{ .venue }}</p>
-    </article>
-    {{ end }}
-  </div>
-  {{ with .Site.Params.scholar }}<a class="more" href="{{ . }}" rel="noopener noreferrer">Google Scholar →</a>{{ end }}
-</section>
 
 <section class="section" aria-labelledby="projects-head">
   <h2 class="section-head" id="projects-head">Selected projects</h2>

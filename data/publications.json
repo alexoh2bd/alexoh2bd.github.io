@@ -2,7 +2,7 @@
   {
     "title": "Document-as-Image Representations Fall Short for Scientific Retrieval",
     "authors": "Ghazal Khalighinejad, Raghuveer Thirukovalluru, Alexander H. Oh, Bhuwan Dhingra",
-    "venue": "arXiv preprint, 2026",
+    "venue": "COLM 2026",
     "href": "https://arxiv.org/abs/2604.18508",
     "blurb": "ArXivDoc: an 8,210-document open-domain scientific retrieval benchmark showing text-based representations outperform document-as-image approaches. Contributed data annotation filtering that distilled 4,059 candidates to 547 evidence-grounded queries.",
     "evals": true
