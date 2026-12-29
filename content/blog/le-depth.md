@@ -5,6 +5,7 @@ description: "Monocular depth estimation using a ViT encoder with LeJEPA multi-v
 excerpt: "ViT-Small encoder trained with LeJEPA multi-view self-supervised learning and SIGReg regularization on 1280×720 drone footage — served via a REST API with sub-second inference on arbitrary images."
 report_link: "https://github.com/alexoh2bd/le_depth"
 report_label: "Repository: alexoh2bd/le_depth →"
+tags: ["self-supervised"]
 ---
 
 **Main takeaway.** LeDEEP is "monocular depth estimation using a Vision Transformer encoder with LeJEPA-style multi-view self-supervised learning and SIGReg regularization." Trained on 1280×720 aerial drone footage from the DDOS dataset, the model is served through a Flask + Gunicorn REST API with a live frontend — turning depth estimation from a research script into an endpoint any application can hit.

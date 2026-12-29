@@ -5,6 +5,7 @@ description: "Scaling deep goal-conditioned RL with isotropic Gaussian regulariz
 excerpt: "Applying Sketched Isotropic Gaussian Regularization to the actor trunk prevents representation collapse at depth, improving humanoid evaluation success in goal-conditioned RL."
 report_link: "https://api.wandb.ai/links/aho13-duke-university/x91o1azt"
 report_label: "Full experiment report on Weights & Biases →"
+tags: ["rl", "self-supervised"]
 ---
 
 **Main takeaway.** Applying **Sketched Isotropic Gaussian Regularization (SIGReg-ISO)** to the *actor trunk* of a deep goal-conditioned RL network reduces representation collapse at scale. Across humanoid and reacher tasks in [Brax](https://github.com/google/brax), isotropic regularization on the actor produces more stable training and higher evaluation success rates than the unregularized baseline — without adding any learned parameters.

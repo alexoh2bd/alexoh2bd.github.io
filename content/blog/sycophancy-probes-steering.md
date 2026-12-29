@@ -5,6 +5,7 @@ description: "Linear probes and steering to detect sycophancy and calibrate asse
 excerpt: "TruthfulQA + epistemic-integrity probes, steering on MHA/MLP/residuals — citations, pipeline, and what to expect from the experiments."
 report_link: "https://github.com/alexoh2bd/Sycophancy_Probes"
 report_label: "Repository: alexoh2bd/Sycophancy_Probes →"
+tags: ["evals", "interpretability"]
 ---
 
 **Sycophancy_Probes** implements **linear probes** on internal transformer activations to study **sycophancy** and related failure modes, plus an **assertiveness** pipeline for epistemic calibration. The codebase trains probes on **MHA**, **MLP**, and **residual-stream** locations, then runs **activation steering** at inference (subtracting a scaled probe direction from hidden states) to push behavior toward more truthful or better-calibrated outputs.

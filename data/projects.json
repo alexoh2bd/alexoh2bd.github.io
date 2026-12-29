@@ -1,5 +1,4 @@
 [
-
   {
     "title": "Scaling deep goal-conditioned RL with SIGReg-ISO",
     "subtitle": "Self-supervised Reinforcement Learning · Representation Learning · JAX Simulations",
@@ -9,9 +8,18 @@
     "image_alt": "Brax humanoid reaching goal with SIGReg-ISO regularization on actor trunk",
     "blurb": "Applies Sketched Isotropic Gaussian Regularization to the actor trunk of a deep goal-conditioned RL network, preventing representation collapse at scale and improving humanoid evaluation success in Brax.",
     "links": [
-      { "label": "Article", "href": "/blog/self-supervised-rl/" },
-      { "label": "W&B Report", "href": "https://api.wandb.ai/links/aho13-duke-university/x91o1azt" },
-      { "label": "Code", "href": "https://github.com/alexoh2bd/Self-Supervised-RL" }
+      {
+        "label": "Article",
+        "href": "/blog/self-supervised-rl/"
+      },
+      {
+        "label": "W&B Report",
+        "href": "https://api.wandb.ai/links/aho13-duke-university/x91o1azt"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/Self-Supervised-RL"
+      }
     ]
   },
   {
@@ -23,8 +31,14 @@
     "image_alt": "Sentinel defense system dashboard showing claim analysis metrics, pipeline status, and ticker coverage",
     "blurb": "Defense Stock Claim Analyzer. Scrapes tweets about defense stocks, filters out bots, fetches the actual price movement and surrounding news, then labels each claim as exaggerated, accurate, or understated. Tracks account-level credibility to surface who's consistently right and who's full of it.",
     "links": [
-      { "label": "Website", "href": "https://sentinel.michaelsaju.com/" },
-      { "label": "Code", "href": "https://github.com/sam-packer/Sentinel" }
+      {
+        "label": "Website",
+        "href": "https://sentinel.michaelsaju.com/"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/sam-packer/Sentinel"
+      }
     ]
   },
   {
@@ -36,8 +50,14 @@
     "image_alt": "One Haut Encoded interface showing a style profile and curated favourite clothing grid",
     "blurb": "Fashion recommendation stack on the H&M Personalized dataset: popularity baseline, KNN content-based filtering (product metadata and ResNet50 image embeddings), and neural collaborative filtering. Includes a static demo and FastAPI backend for live inference.",
     "links": [
-      { "label": "Website", "href": "https://one-haut-encoded.github.io/" },
-      { "label": "Code", "href": "https://github.com/One-Haut-Encoded/One-Haut-Encoded.github.io" }
+      {
+        "label": "Website",
+        "href": "https://one-haut-encoded.github.io/"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/One-Haut-Encoded/One-Haut-Encoded.github.io"
+      }
     ]
   },
   {
@@ -49,8 +69,14 @@
     "image_alt": "Drone input image (top) and LeJEPA depth prediction in inferno colormap (bottom)",
     "blurb": "ViT-Small encoder trained with LeJEPA multi-view self-supervised learning and SIGReg regularization on 1280×720 drone footage (DDOS dataset), served via a Flask + Gunicorn REST API with sub-second inference on arbitrary images.",
     "links": [
-      { "label": "Article", "href": "/blog/le-depth/" },
-      { "label": "Code", "href": "https://github.com/alexoh2bd/le_depth" }
+      {
+        "label": "Article",
+        "href": "/blog/le-depth/"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/le_depth"
+      }
     ]
   },
   {
@@ -62,8 +88,14 @@
     "image_alt": "World-model imagination rollout in the Crafter environment",
     "blurb": "Collect human and agent Crafter rollouts in the browser, demo trained policies with overlays, and compare world-model imagination to live frames (FastAPI + React; Railway + Vercel).",
     "links": [
-      { "label": "Code", "href": "https://github.com/alexoh2bd/crafter-rollout-app" },
-      { "label": "Article", "href": "/blog/crafter-rollout-collector/" }
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/crafter-rollout-app"
+      },
+      {
+        "label": "Article",
+        "href": "/blog/crafter-rollout-collector/"
+      }
     ]
   },
   {
@@ -73,8 +105,14 @@
     "featured": true,
     "blurb": "Linear probes on MHA, MLP, and residual streams for sycophancy (TruthfulQA) and assertiveness (epistemic-integrity), with activation steering and R² head maps.",
     "links": [
-      { "label": "Code", "href": "https://github.com/alexoh2bd/Sycophancy_Probes" },
-      { "label": "Article", "href": "/blog/sycophancy-probes-steering/" }
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/Sycophancy_Probes"
+      },
+      {
+        "label": "Article",
+        "href": "/blog/sycophancy-probes-steering/"
+      }
     ]
   },
   {
@@ -86,7 +124,10 @@
     "image_alt": "CLIP attack comparison: original vs. Base vs. Large attack on a Patriots Quarterback image",
     "blurb": "Explores adversarial attacks and defenses around multimodal embeddings (e.g. OpenAI CLIP ViT-L/14). Replace with a precise one-sentence summary when ready.",
     "links": [
-      { "label": "Code", "href": "https://github.com/alexoh2bd/Attack_Embeddings" }
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/Attack_Embeddings"
+      }
     ]
   },
   {
@@ -98,7 +139,10 @@
     "image_alt": "Login screen for the sports betting app",
     "blurb": "Sports wagering app with Google login, live odds for major leagues, mock cash balances, and real-time payouts.",
     "links": [
-      { "label": "Details", "href": "/projects/project-mansfield/" }
+      {
+        "label": "Details",
+        "href": "/projects/project-mansfield/"
+      }
     ]
   },
   {
@@ -110,8 +154,14 @@
     "image_alt": "Hosts and stacks network demo screenshot",
     "blurb": "Packet routing simulation with Ethernet, IP, TCP, and ARP on FreeBSD VMs and virtual switches.",
     "links": [
-      { "label": "Details", "href": "/projects/network-simulation/" },
-      { "label": "Code", "href": "https://github.com/alexoh2bd/CS_431-Network-Simulation" }
+      {
+        "label": "Details",
+        "href": "/projects/network-simulation/"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/alexoh2bd/CS_431-Network-Simulation"
+      }
     ]
   }
 ]

@@ -1,0 +1,12 @@
+{{/* A project from data/projects.json as a row. Context: the project map. */}}
+<article class="row">
+  <div>
+    {{ $href := "" }}{{ with .links }}{{ $href = (index . 0).href }}{{ end }}
+    <a class="row-title" href="{{ $href }}">{{ .title }}</a>
+    {{ with .blurb }}<p class="row-sub">{{ . }}</p>{{ end }}
+    <p class="row-links">
+      {{ range $i, $l := .links }}{{ if $i }} · {{ end }}<a href="{{ $l.href }}"{{ if hasPrefix $l.href "http" }} rel="noopener noreferrer"{{ end }}>{{ $l.label }}</a>{{ end }}
+    </p>
+  </div>
+  {{ with .date }}<span class="row-date">{{ . }}</span>{{ end }}
+</article>
