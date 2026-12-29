@@ -29,24 +29,6 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="writing-head">
-  <h2 class="section-head" id="writing-head">Recent writing</h2>
-  <div class="rows">
-    {{ range .Site.Data.publications }}
-    <article class="row">
-      <a class="row-title" href="{{ .href }}" rel="noopener noreferrer">{{ .title }}</a>
-      <span class="row-date">{{ .venue }}</span>
-    </article>
-    {{ end }}
-    {{ range first 5 $posts }}
-    <article class="row">
-      <a class="row-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <time class="row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
-    </article>
-    {{ end }}
-  </div>
-  <a class="more" href="{{ "/blog/" | relURL }}">All writing →</a>
-</section>
 
 
 <section class="section" aria-labelledby="projects-head">
