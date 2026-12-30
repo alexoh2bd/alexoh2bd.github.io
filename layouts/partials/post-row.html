@@ -1,0 +1,8 @@
+{{/* A blog page as a row. Context: the page. */}}
+<article class="row">
+  <div>
+    <a class="row-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ with .Params.excerpt }}<p class="row-sub">{{ . }}</p>{{ end }}
+  </div>
+  <time class="row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
+</article>

@@ -1,18 +1,12 @@
 {{ define "main" }}
-<div class="page page--simple">
-  <main class="content content--wide">
-    <h1 class="page-title">Blog</h1>
-    <ul class="blog-list">
-      {{ range .Pages.ByDate.Reverse }}
-      <li>
-        <a class="blog-row" href="{{ .Permalink }}">
-          <h3 class="blog-row-title">{{ .Title }}</h3>
-          <time class="blog-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-          {{ with .Params.excerpt }}<p class="blog-row-excerpt">{{ . }}</p>{{ end }}
-        </a>
-      </li>
-      {{ end }}
-    </ul>
-  </main>
-</div>
+<h1 class="page-title">Writing</h1>
+<p class="deck">Notes on evals, self-supervised learning and RL. <a href="{{ "index.xml" | relURL }}">RSS</a></p>
+{{ range .Pages.GroupByDate "2006" }}
+<section class="section">
+  <h2 class="section-head">{{ .Key }}</h2>
+  <div class="rows">
+    {{ range .Pages }}{{ partial "post-row.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
 {{ end }}

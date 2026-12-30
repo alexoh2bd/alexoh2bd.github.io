@@ -1,7 +1,5 @@
 {{ with .subtitle }}
-<div class="tag-row" role="list">
-  {{ range split . " · " }}
-  <span class="chip chip--tag" role="listitem">{{ strings.TrimSpace . }}</span>
-  {{ end }}
-</div>
+<ul class="tags">
+  {{ range split . " · " }}<li>{{ strings.TrimSpace . }}</li>{{ end }}
+</ul>
 {{ end }}

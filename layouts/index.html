@@ -1,68 +1,41 @@
 {{ define "main" }}
-<div class="page">
-  <aside class="sidebar" aria-label="About">
-    <header class="identity in-sidebar">
-      <img
-        class="profile-photo"
-        src="{{ "assets/img/content/profile.jpeg" | relURL }}"
-        alt="{{ .Site.Title }}"
-        width="120"
-        height="120"
-      />
-      <h1 class="name">{{ .Site.Title }}</h1>
-      <p class="about">{{ .Site.Params.bio }}</p>
-      {{ partial "social-nav.html" . }}
-    </header>
-  </aside>
-
-  <main class="content" id="research">
-    <section class="block">
-      <h2 class="sr-only">Research</h2>
-
-      {{ .Content }}
-
-      <section class="theme" aria-labelledby="featured-heading">
-        <h3 id="featured-heading">Featured projects</h3>
-        <div class="project-row-list">
-          {{ range where $.Site.Data.projects "featured" true }}
-          {{ $p := . }}
-          <article class="project-row">
-            {{ with $p.image }}
-            <div class="project-row-media">
-              <img src="{{ . }}" alt="{{ $p.image_alt }}" loading="lazy" />
-            </div>
-            {{ end }}
-            <div class="project-row-body">
-              <div class="card-head">
-                {{ partial "project-tags.html" . }}
-              </div>
-              <h4 class="card-title">{{ .title }}</h4>
-              {{ with .date }}<p class="card-meta">{{ . }}</p>{{ end }}
-              {{ with .blurb }}<p class="blurb">{{ . }}</p>{{ end }}
-              {{ with .links }}
-              <p class="extra">
-                {{ range $i, $link := . }}
-                {{ if $i }} · {{ end }}<a href="{{ $link.href }}"{{ if (hasPrefix $link.href "http") }} rel="noopener noreferrer" target="_blank"{{ end }}>{{ $link.label }}</a>
-                {{ end }}
-              </p>
-              {{ end }}
-            </div>
-          </article>
-          {{ end }}
-        </div>
-      </section>
-
-      <section class="theme" aria-labelledby="blog-heading">
-        <h3 id="blog-heading">From the blog</h3>
-        {{ $posts := where .Site.RegularPages "Section" "blog" }}
-        {{ with (index ($posts.ByDate.Reverse) 0) }}
-        <p class="latest-post">
-          <a class="latest-post-link" href="{{ .Permalink }}">{{ .Title }}</a>
-          <time class="teaser-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-        </p>
-        {{ end }}
-      </section>
-    </section>
-  </main>
+{{ $posts := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+<section class="about">
+  <img class="portrait" src="{{ "assets/img/content/portrait.jpg" | relURL }}" alt="Portrait of {{ .Site.Title }}" width="600" height="800" />
+  <div>
+    <h1 class="name">{{ .Site.Title }}</h1>
+    <p class="strap">{{ .Site.Params.strap }}</p>
+  </div>
+</section>
+<div class="bio">
+  <p>{{ .Site.Params.bio }}</p>
+  {{ partial "social-nav.html" . }}
 </div>
+
+<section class="section section--evals" id="evals" aria-labelledby="evals-head">
+  <h2 class="section-head" id="evals-head">Evals <span class="badge">current focus</span></h2>
+  <p class="section-intro">{{ .Site.Params.evals_intro }}</p>
+  <div class="rows">
+    {{ range where .Site.Data.publications "evals" true }}
+    <article class="row">
+      <div>
+        <a class="row-title" href="{{ .href }}" rel="noopener noreferrer">{{ .title }}</a>
+        <p class="row-sub">{{ .blurb }}</p>
+      </div>
+      <span class="row-date">{{ .venue }}</span>
+    </article>
+    {{ end }}
+    {{ range where $posts "Params.tags" "intersect" (slice "evals") }}{{ partial "post-row.html" . }}{{ end }}
+  </div>
+</section>
+
+
+
+<section class="section" aria-labelledby="projects-head">
+  <h2 class="section-head" id="projects-head">Selected projects</h2>
+  <div class="rows">
+    {{ range first 4 (where .Site.Data.projects "featured" true) }}{{ partial "project-row.html" . }}{{ end }}
+  </div>
+  <a class="more" href="{{ "/projects/" | relURL }}">All projects →</a>
+</section>
 {{ end }}

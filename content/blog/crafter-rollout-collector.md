@@ -5,6 +5,7 @@ description: "Crafter rollout collector web app — human & agent data, policy d
 excerpt: "Full-stack Crafter rollouts, policy demos in the browser, and world-model imagination side-by-side with real frames — motivation, stack, and literature."
 report_link: "https://github.com/alexoh2bd/crafter-rollout-app"
 report_label: "Repository: alexoh2bd/crafter-rollout-app →"
+tags: ["rl", "world models"]
 ---
 
 **crafter-rollout-app** is a full-stack web application for collecting rollouts in the **Crafter** open-world survival environment, demoing trained policy checkpoints in the browser, and visualizing **world-model imagination** rollouts next to real frames. It is designed so that dataset building, qualitative evaluation, and communication of model behavior stay in one loop instead of scattered scripts.

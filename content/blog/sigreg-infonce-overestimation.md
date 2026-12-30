@@ -5,6 +5,7 @@ description: "SIGReg + InfoNCE for overestimation bias in JaxGCRL — Alex Oh"
 excerpt: "Main takeaway from JaxGCRL experiments: pairing Sketched Isotropic Gaussian Regularization with InfoNCE reins in optimistic contrastive signal."
 report_link: "https://wandb.ai/aho13-duke-university/JaxGCRL_testing/reports/stand-still-please---VmlldzoxNTkzMzY5Mg"
 report_label: "Full report on Weights & Biases →"
+tags: ["rl", "self-supervised"]
 ---
 
 **Main takeaway.** In our **JaxGCRL** experiments, combining **InfoNCE** with **SIGReg** (Sketched Isotropic Gaussian Regularization — distribution matching that pushes representations toward an isotropic Gaussian structure and limits collapse) helps **correct overestimation bias** that shows up when the contrastive signal is left unconstrained. The regularizer does not replace InfoNCE; it *calibrates* the representation geometry so the contrastive objective does not become misleadingly optimistic about how aligned or informative the embeddings are during training.

@@ -24,7 +24,9 @@ summaryLength = 0
   endLevel = 4
 
 [params]
-  description = "Alex Oh — research and projects."
+  description = "Alex Oh — evals, self-supervised learning and reinforcement learning."
+  strap = "ML researcher working on evals, self-supervised learning and reinforcement learning."
+  evals_intro = "My current focus is evaluation: benchmarks, probes and analyses that test model behaviour directly instead of relying on proxy scores."
   bio = "My personal mission is to build AI systems that genuinely understand the world and interact with their environment responsibly. My research sits at the intersection of self-supervised learning, reinforcement learning, and AI safety: three areas I see as deeply connected. I study how models can learn structured world representations through JEPA architectures, and how RL agents can act reliably within them."
   email = "alexoh2020@gmail.com"
   github = "https://github.com/alexoh2bd"

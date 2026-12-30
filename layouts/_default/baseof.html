@@ -2,9 +2,19 @@
 <html lang="en">
   {{ partial "head.html" . }}
   <body>
-    <header class="site-header">
-      {{ partial "nav.html" . }}
-    </header>
-    {{ block "main" . }}{{ end }}
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="container">
+      <header class="masthead">
+        <a href="{{ "/" | relURL }}" class="site-name">{{ .Site.Title }}</a>
+        {{ partial "nav.html" . }}
+      </header>
+      <main id="main">
+        {{ block "main" . }}{{ end }}
+      </main>
+      <footer class="footer">
+        <span>© {{ now.Year }} {{ .Site.Title }}</span>
+        {{ partial "social-nav.html" . }}
+      </footer>
+    </div>
   </body>
 </html>

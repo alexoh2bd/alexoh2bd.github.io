@@ -1,4 +1,4 @@
 ---
-title: "Blog"
-description: "Blog — Alex Oh"
+title: "Writing"
+description: "Writing — Alex Oh"
 ---
